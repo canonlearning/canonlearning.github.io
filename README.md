@@ -1,4 +1,4 @@
-# canonlearning.ai
+# canonlearning.io
 
 The landing site for [Canon Learning](https://github.com/canonlearning/canon):
 a home page and an about page. It is plain HTML and one stylesheet, with no
@@ -9,10 +9,10 @@ build step, and GitHub Pages serves the files as they are.
 - `demo/index.html` shows one visual from a course alone, for the frame on the
   home page.
 - `style.css` styles the pages.
-- `CNAME` sets the address, `canonlearning.ai`.
+- `CNAME` sets the address, `canonlearning.io`.
 
 Each course is its own repository and publishes itself. GitHub Pages serves
-a repository named `probability-1` at `canonlearning.ai/probability-1`, so
+a repository named `probability-1` at `canonlearning.io/probability-1`, so
 the links here to a course are relative (`probability-1/`).
 
 To preview, serve this folder with any static file server. The links to a
